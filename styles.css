@@ -27,6 +27,13 @@ html {
   /* Matches the height of the nav bar */
 }
 
+
+
+
+
+
+
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
